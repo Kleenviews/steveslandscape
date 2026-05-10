@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steve's General Landscaping Co. | Fencing, Patios, Driveways & Landscaping | West Sussex</title>
+<meta name="description" content="Professional landscaping services in West Sussex. Fencing, patios, driveways, green area landscaping and general works. Free no-obligation quotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bark:    #2C1A0E;
+    --earth:   #4A2E1A;
+    --soil:    #6B3F22;
+    --clay:    #8B5E3C;
+    --sand:    #C4956A;
+    --straw:   #E8C99A;
+    --cream:   #F7F0E6;
+    --moss:    #2D4A1E;
+    --fern:    #3D6B2A;
+    --leaf:    #5A8C3E;
+    --sage:    #7BAF5E;
+    --mint:    #A8CC8C;
+    --fog:     #EFF5EA;
+    --ink:     #1A1108;
+    --body:    #3D2B1A;
+    --muted:   #7A6350;
+    --border:  #D4C4B0;
+    --white:   #FFFFFF;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--body);
+    background: var(--cream);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Libre Baskerville', serif;
+    color: var(--bark);
+    line-height: 1.25;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: rgba(247,240,230,0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    z-index: 200;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 1.1rem;
+    color: var(--bark);
+    font-weight: 700;
+  }
+
+  .logo-icon {
+    width: 38px; height: 38px;
+    background: var(--moss);
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .logo-icon svg { width: 22px; height: 22px; }
+
+  .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+  .logo-name { font-size: 1rem; color: var(--bark); }
+  .logo-sub { font-size: 0.65rem; font-family: 'Outfit', sans-serif; font-weight: 500; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
+
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--body);
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--fern); }
+
+  .nav-cta {
+    background: var(--moss);
+    color: var(--white) !important;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    font-weight: 600 !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--fern) !important; color: var(--white) !important; }
+
+  .burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
+  }
+  .burger span {
+    display: block;
+    width: 24px; height: 2px;
+    background: var(--bark);
+    border-radius: 2px;
+    transition: all 0.3s;
+  }
+
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 70px; left: 0; right: 0;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    padding: 1.5rem 2rem;
+    z-index: 199;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--body);
+    padding: 0.4rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background:
+      linear-gradient(to bottom, rgba(28,16,6,0.55) 0%, rgba(28,16,6,0.3) 60%, rgba(28,16,6,0.6) 100%),
+      url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+    padding-top: 70px;
+  }
+
+  .hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--white);
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: var(--straw);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 30px;
+    margin-bottom: 1.8rem;
+  }
+
+  .hero h1 {
+    font-family: 'Libre Baskerville', serif;
+    color: var(--white);
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.4);
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--mint);
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.88);
+    max-width: 520px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.8;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--fern);
+    color: var(--white);
+    padding: 0.85rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--moss); transform: translateY(-1px); }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    padding: 0.85rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 2px solid rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+    display: inline-block;
+  }
+  .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.1); }
+
+  .hero-trust {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(255,255,255,0.8);
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+
+  .trust-item svg { width: 16px; height: 16px; color: var(--mint); flex-shrink: 0; }
+
+  /* ── SECTIONS ── */
+  section { padding: 5rem 2rem; }
+
+  .section-inner { max-width: 1100px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--fern);
+    margin-bottom: 0.8rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    margin-bottom: 1rem;
+  }
+
+  .section-sub {
+    font-size: 1.05rem;
+    color: var(--muted);
+    max-width: 580px;
+    line-height: 1.8;
+  }
+
+  /* ── ABOUT ── */
+  .about { background: var(--fog); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 3rem;
+  }
+
+  .about-text p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 1.2rem;
+  }
+
+  .about-text p:last-child { margin-bottom: 0; }
+
+  .about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .stat-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--fern);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+
+  .stat-label {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  /* ── SERVICES ── */
+  .services { background: var(--cream); }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .service-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: box-shadow 0.25s, transform 0.2s;
+  }
+
+  .service-card:hover {
+    box-shadow: 0 8px 32px rgba(44,26,14,0.12);
+    transform: translateY(-3px);
+  }
+
+  .service-header {
+    background: var(--moss);
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .service-icon {
+    width: 44px; height: 44px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .service-icon svg { width: 24px; height: 24px; color: var(--mint); }
+
+  .service-header h3 {
+    font-family: 'Libre Baskerville', serif;
+    color: var(--white);
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .service-body { padding: 1.5rem; }
+
+  .service-body p {
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.8;
+    margin-bottom: 1.2rem;
+  }
+
+  .service-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .service-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    font-size: 0.88rem;
+    color: var(--body);
+  }
+
+  .service-features li::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--sage);
+    border-radius: 50%;
+    margin-top: 0.55rem;
+    flex-shrink: 0;
+  }
+
+  /* ── PROCESS ── */
+  .process { background: var(--earth); }
+
+  .process .section-label { color: var(--mint); }
+  .process .section-title { color: var(--white); }
+  .process .section-sub { color: rgba(255,255,255,0.7); }
+
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .step {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+  }
+
+  .step-num {
+    width: 52px; height: 52px;
+    background: var(--fern);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.2rem;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--white);
+  }
+
+  .step h3 {
+    color: var(--straw);
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .step p {
+    color: rgba(255,255,255,0.65);
+    font-size: 0.88rem;
+    line-height: 1.7;
+  }
+
+  /* ── CONTACT ── */
+  .contact { background: var(--fog); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 4rem;
+    margin-top: 3rem;
+    align-items: start;
+  }
+
+  .contact-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--bark);
+  }
+
+  .contact-info p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    font-size: 0.92rem;
+    color: var(--body);
+  }
+
+  .contact-detail svg {
+    width: 18px; height: 18px;
+    color: var(--fern);
+    margin-top: 0.15rem;
+    flex-shrink: 0;
+  }
+
+  .areas-served {
+    margin-top: 1.5rem;
+    padding: 1.2rem;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+
+  .areas-served h4 {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin-bottom: 0.8rem;
+  }
+
+  .areas-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .area-tag {
+    background: var(--fog);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    color: var(--body);
+    font-weight: 500;
+  }
+
+  /* FORM */
+  .contact-form {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.5rem;
+  }
+
+  .contact-form h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .form-sub {
+    color: var(--muted);
+    font-size: 0.88rem;
+    margin-bottom: 2rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .form-group label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--bark);
+    letter-spacing: 0.03em;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 0.75rem 1rem;
+    border: 1.5px solid var(--border);
+    border-radius: 6px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.92rem;
+    color: var(--body);
+    background: var(--cream);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    width: 100%;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--fern);
+    box-shadow: 0 0 0 3px rgba(61,107,42,0.1);
+    background: var(--white);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 110px; }
+
+  .privacy-notice {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 0.8rem;
+    line-height: 1.6;
+  }
+
+  .privacy-notice a {
+    color: var(--fern);
+    text-decoration: underline;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background: var(--moss);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    margin-top: 0.5rem;
+  }
+
+  .submit-btn:hover { background: var(--fern); transform: translateY(-1px); }
+
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .form-success.show { display: block; }
+
+  .success-icon {
+    width: 56px; height: 56px;
+    background: var(--fog);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.2rem;
+  }
+
+  .success-icon svg { width: 28px; height: 28px; color: var(--fern); }
+
+  .form-success h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.6rem;
+    color: var(--bark);
+  }
+
+  .form-success p {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--bark);
+    padding: 3rem 2rem 2rem;
+  }
+
+  .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .footer-brand .logo { color: var(--straw); margin-bottom: 1rem; }
+  .footer-brand .logo-sub { color: rgba(255,255,255,0.4); }
+
+  .footer-brand p {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.88rem;
+    line-height: 1.8;
+    max-width: 280px;
+  }
+
+  .footer-col h4 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--sand);
+    margin-bottom: 1rem;
+  }
+
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.88rem;
+    transition: color 0.2s;
+  }
+  .footer-col ul li a:hover { color: var(--mint); }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.35);
+  }
+
+  .footer-bottom a { color: rgba(255,255,255,0.5); transition: color 0.2s; }
+  .footer-bottom a:hover { color: var(--mint); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .burger { display: flex; }
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-brand p { max-width: 100%; }
+  }
+
+  @media (max-width: 600px) {
+    section { padding: 3.5rem 1.25rem; }
+    nav { padding: 0 1.25rem; }
+    .hero { padding: 0 1.25rem; padding-top: 70px; }
+    .form-row { grid-template-columns: 1fr; }
+    .contact-form { padding: 1.5rem; }
+    .hero-trust { gap: 1.2rem; }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; }
+    .footer-inner { padding: 0; }
+  }
+
+  @media (max-width: 420px) {
+    .process-steps { grid-template-columns: 1fr; }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#a8cc8c">
+        <path d="M12 2a9 9 0 0 1 9 9c0 4.5-9 13-9 13S3 15.5 3 11a9 9 0 0 1 9-9z"/>
+        <circle cx="12" cy="11" r="3"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <span class="logo-name">Steve's Landscaping Co.</span>
+      <span class="logo-sub">West Sussex</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">How It Works</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <button class="burger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#process" onclick="closeMenu()">How It Works</a>
+  <a href="#contact" onclick="closeMenu()">Get a Quote</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+      West Sussex · Fully Insured
+    </div>
+    <h1>Landscapes Built to <em>Last</em></h1>
+    <p>From fencing and patios to driveways and full garden transformations — honest, reliable groundwork done right.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Get a Free Quote</a>
+      <a href="#services" class="btn-outline">View Services</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Fully Insured
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Free Quotes
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No Obligation
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Local Tradesmen
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <p class="section-label">Who We Are</p>
+    <h2 class="section-title">Straightforward Work,<br>Proper Results</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Steve's General Landscaping Co. is a West Sussex-based groundwork and landscaping company built on straightforward values — show up, do the job properly, leave the site clean, and charge a fair price.</p>
+        <p>We handle everything from garden transformations and green area landscaping to hard standing, driveways, patios, and fencing. Whether it's a small residential job or a larger outdoor project, we bring the same care and attention to every site.</p>
+        <p>No call centres, no subcontractors you've never met. You deal with us directly from quote to completion.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Free Quotes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">✓</div>
+          <div class="stat-label">Fully Insured</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">W. Sussex</div>
+          <div class="stat-label">Based Locally</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">0</div>
+          <div class="stat-label">Hidden Charges</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <p class="section-label">What We Do</p>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">From the ground up — hard landscaping, boundaries, and outdoor living spaces done properly.</p>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-header">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <h3>Fencing</h3>
+        </div>
+        <div class="service-body">
+          <p>Supply and installation of a range of fencing types for residential and light commercial properties. Boundaries done cleanly, securely, and to last.</p>
+          <ul class="service-features">
+            <li>Close board and panel fencing</li>
+            <li>Post and rail</li>
+            <li>Garden screening and trellis</li>
+            <li>Gate fitting and hanging</li>
+            <li>Post replacement and repairs</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-header">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="20" height="7" rx="1"/><path d="M6 14V7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7"/></svg>
+          </div>
+          <h3>Patios</h3>
+        </div>
+        <div class="service-body">
+          <p>Design and installation of outdoor patio areas using a range of materials to suit your property and budget. Properly prepared bases for a finish that stays flat.</p>
+          <ul class="service-features">
+            <li>Natural stone and porcelain slabs</li>
+            <li>Block paving and brick</li>
+            <li>Concrete and aggregate options</li>
+            <li>Proper sub-base preparation</li>
+            <li>Pointing and edging</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-header">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18M5 17V9l7-6 7 6v8"/><path d="M9 17V13h6v4"/></svg>
+          </div>
+          <h3>Driveways</h3>
+        </div>
+        <div class="service-body">
+          <p>New driveway installation and resurfacing for homes across West Sussex. Clean access, proper drainage considered, and a kerb appeal that adds value.</p>
+          <ul class="service-features">
+            <li>Block paving driveways</li>
+            <li>Tarmac and asphalt</li>
+            <li>Gravel and shingle</li>
+            <li>Resin bound surfaces</li>
+            <li>Dropped kerb coordination</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-header">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20z"/><path d="M12 8c-2.5 0-4 1.5-4 4s1.5 4 4 4 4-1.5 4-4"/><path d="M12 12V8"/></svg>
+          </div>
+          <h3>Green Area Landscaping</h3>
+        </div>
+        <div class="service-body">
+          <p>Full garden and green space landscaping — from clearance and levelling through to lawns, planting beds, and finished outdoor spaces ready to enjoy.</p>
+          <ul class="service-features">
+            <li>Garden clearance and prep</li>
+            <li>Lawn laying (turf and seed)</li>
+            <li>Raised beds and borders</li>
+            <li>Topsoil supply and grading</li>
+            <li>Retaining walls and steps</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-header">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+          </div>
+          <h3>General Works</h3>
+        </div>
+        <div class="service-body">
+          <p>Not every job fits a neat category. If you need outdoor groundwork done — we'll take a look and give you an honest assessment and fair price.</p>
+          <ul class="service-features">
+            <li>Site clearance and waste removal</li>
+            <li>Concrete bases and hard standing</li>
+            <li>Kerbing and edging</li>
+            <li>Shed and outbuilding bases</li>
+            <li>General outdoor repairs</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="section-inner">
+    <p class="section-label">How It Works</p>
+    <h2 class="section-title">Simple from Start to Finish</h2>
+    <p class="section-sub">No jargon, no pressure. Just a clear process so you know exactly what to expect.</p>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Get in Touch</h3>
+        <p>Fill in the form below or call us directly. Tell us what you need and whereabouts you are.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Free Site Visit</h3>
+        <p>We'll come out, take a look, and talk through the options. No charge, no obligation.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Clear Quote</h3>
+        <p>You'll get a written quote with a fair price and realistic timeline. No surprises.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>Job Done Properly</h3>
+        <p>We get on with it, keep you updated, and leave the site clean when we're finished.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <p class="section-label">Get In Touch</p>
+    <h2 class="section-title">Request a Free Quote</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>We'd love to hear about your project</h3>
+        <p>Fill in the form and we'll be in touch to arrange a free site visit at a time that suits you. No hard sell, just an honest look at what's needed.</p>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.41 2 2 0 0 1 3.55 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+          <span>We'll call you — leave your number in the form</span>
+        </div>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>your@email.com</span>
+        </div>
+        <div class="areas-served">
+          <h4>Areas Covered</h4>
+          <div class="areas-list">
+            <span class="area-tag">Littlehampton</span>
+            <span class="area-tag">Bognor Regis</span>
+            <span class="area-tag">Arundel</span>
+            <span class="area-tag">Worthing</span>
+            <span class="area-tag">Chichester</span>
+            <span class="area-tag">Rustington</span>
+            <span class="area-tag">Angmering</span>
+            <span class="area-tag">Ferring</span>
+            <span class="area-tag">Yapton</span>
+            <span class="area-tag">& surrounding areas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div id="formWrap">
+          <h3>Tell Us About Your Project</h3>
+          <p class="form-sub">We aim to respond within 24 hours on working days.</p>
+          <form id="quoteForm" name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" name="fname" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Smith">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="07700 000000" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option>Fencing</option>
+                <option>Patio</option>
+                <option>Driveway</option>
+                <option>Green Area Landscaping</option>
+                <option>General Works</option>
+                <option>Not sure — need advice</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell Us More</label>
+              <textarea id="message" name="message" placeholder="Describe your project, rough size, any other details that might help..."></textarea>
+            </div>
+            <button type="button" class="submit-btn" onclick="submitForm()">Send Enquiry →</button>
+            <p class="privacy-notice">
+              By submitting this form you agree to our <a href="/privacy.html">Privacy Policy</a>. We'll only use your details to respond to your enquiry.
+            </p>
+          </form>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Enquiry Sent!</h3>
+          <p>Thanks for getting in touch. We'll give you a call within 24 hours to discuss your project and arrange a free site visit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:1rem;">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#a8cc8c; width:22px; height:22px;">
+              <path d="M12 2a9 9 0 0 1 9 9c0 4.5-9 13-9 13S3 15.5 3 11a9 9 0 0 1 9-9z"/>
+              <circle cx="12" cy="11" r="3"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name" style="color:#e8c99a;">Steve's Landscaping Co.</span>
+            <span class="logo-sub">West Sussex</span>
+          </div>
+        </div>
+        <p>Professional landscaping, fencing, patios, and driveways across West Sussex. Honest work at a fair price.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Fencing</a></li>
+          <li><a href="#services">Patios</a></li>
+          <li><a href="#services">Driveways</a></li>
+          <li><a href="#services">Landscaping</a></li>
+          <li><a href="#services">General Works</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#contact">Get a Quote</a></li>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Steve's General Landscaping Co. West Sussex. All rights reserved.</span>
+      <span>Serving the Arun district and surrounding areas</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+  function submitForm() {
+    var fname = document.getElementById('fname').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if (!fname || !phone) {
+      alert('Please enter your name and phone number.');
+      return;
+    }
+    document.getElementById('formWrap').style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      e.preventDefault();
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        var top = target.getBoundingClientRect().top + window.pageYOffset - 80;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
